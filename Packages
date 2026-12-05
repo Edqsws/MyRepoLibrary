@@ -1,0 +1,1142 @@
+Package: ai.akemi.appsyncunified
+Version: 116.2
+Architecture: iphoneos-arm
+Maintainer: Karen/あけみ <karen@akemi.ai>
+Installed-Size: 636
+Depends: firmware (>= 5.0), mobilesubstrate (>= 0.9.5100), firmware (<< 26.0)
+Conflicts: us.hackulo.appsync50, us.hackulo.appsync50plus, com.hackyouriphone.appsync7, com.teiron.ppsync, appsync50plus2.25pp, com.linusyang.appsync, com.sull.appsyncunified, com.sull.appsyncunifiedbeta, com.xsellize.appsync50, com.xsellize.appsync50plus, appsync50plus.178, appsync50plus2.178, cydia.net.angelxwind.appsyncunified, com.ifucker.appsync, com.sexyphonetech.appsyncunified, appsyncunifiedofficial, org.digbick.asufixed, cn.mingmei.asu623517234615234813, technology.goated.appsync, technology.goated.appsyncunified, vaginalfisting.appsynctool, science.xnu.substitute, akemi.appsink, akemi.appsyncunifed, akemi.appsyncunifed2, akemi.appsyncunifedpatched, appsyncpatched, appsyncrootless, weaponized.autism.technology.appsyncunified, ellekit (<< 1.1)
+Replaces: us.hackulo.appsync50, net.angelxwind.appsyncunified
+Provides: appsync, net.angelxwind.appsyncunified
+Filename: debs/ai.akemi.appsyncunified.deb
+Size: 78060
+MD5sum: 24c6faafc2b7ac718cd006eb2f7d6b69
+SHA1: b990a749c990cb7877314b486043c3e4dba1f02b
+SHA256: ef38216c6c829590ad1a9e408c7143ead804c5928e33eaee72544d284eea6aac
+Section: Tweaks
+Homepage: https://cydia.akemi.ai/
+Description: Enables the ability to install unsigned/fakesigned iOS applications.
+Author: Karen/あけみ, Linus Yang <karen@akemi.ai>
+Depiction: https://cydia.akemi.ai/?page/ai.akemi.appsyncunified
+Name: AppSync Unified
+
+Package: applist
+Version: 1.5.16
+Architecture: iphoneos-arm
+Maintainer: Ryan Petrich <rpetrich@gmail.com>
+Installed-Size: 780
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 3.0), com.rpetrich.rocketbootstrap (>= 1.0.7~beta3) | firmware (<< 7.0)
+Conflicts: com.a3tweaks.polus (<< 2.0.7)
+Filename: debs/applist.deb
+Size: 185678
+MD5sum: 74121bbe0ce902cfe125e2e74fe87cdb
+SHA1: 8d1dc8bf2a88bc1a5ae8142700e2e97a85a010a3
+SHA256: e127cb84f36c71883321322adf8d555b0aa5760ecdbd9583e51b303d4264441a
+Section: System
+Description: Allow extensions to read the list of installed apps
+Author: Ryan Petrich <rpetrich@gmail.com>
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=AppListDp
+Dev: rpetrich
+Name: AppList
+Website: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=AppListDp
+
+Package: bp.timezonefix6
+Version: 1.0.0-4
+Architecture: iphoneos-arm
+Pre-Depends: dpkg (>= 1.18.10-12)
+Depends: firmware (>= 6.0), firmware (<< 7.0), coreutils-bin
+Conflicts: bp.timezonefix3, bp.timezonefix4, bp.timezonefix5, bp.timezonefix7, bp.timezonefix8, bp.timezonefix9
+Filename: debs/bp.timezonefix6.deb
+Size: 1456
+MD5sum: 82fa128ad4db8a2e71e6bf54bcddbbce
+SHA1: dd7871c77d1d2e362d2fbefdfe112c268fc7c5d3
+SHA256: 415d83c2ac44a8cb1c22a64c8d039d69b0cbe4c6b2b90119190989d3c2df294b
+Section: Tweaks
+Description: A simple package to update time zones.
+ This package updates time zones. It uses time zone data 2018i (30.12.2018).
+ Tested on iOS 6.1.3. You may try to install this on other versions of iOS 6 but I don't guarantee that it will work. If it doesn't work then the device WILL BOOTLOOP. Please make sure you have AFC or SSH enabled before installing.
+ If you happen to get in the bootloop:
+ 1. Connect to your device either via AFC or SSH.
+ 2. Navigate to /usr/share/icu.
+ 3. Remove the file with the .dat extension (not the .bak one!)
+ 4. Rename the remaining file so that it doesn't have the .bak extension.
+ 5. Make another backup of that file.
+ 6. Uninstall this package.
+ 7. Repeat step 4.
+ 8. Please report this to me.
+Author: BuIlDaLiBlE <a-kurkino@yandex.ru>
+Name: Time Zones Update (iOS 6)
+
+Package: ch.ringwald.hidsupport
+Version: 1.3.1-1
+Architecture: iphoneos-arm
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 345
+Depends: mobilesubstrate (>= 0.9.5101), firmware (>= 3.0), com.rpetrich.rocketbootstrap (>= 1.0.2) | firmware (<< 7.0)
+Filename: debs/ch.ringwald.hidsupport.deb
+Size: 30210
+MD5sum: f4ceb60c73a4702453dedb02a10da739
+SHA1: cb8ed9aaea0640cbfa335d53d903aa82455bc3a3
+SHA256: e96a310ddb1ced567a267d450b56c93a6429a7c2ef036a1458c7e7a76e0975c1
+Section: Tweaks
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=hidsupportData
+Description: support for HID on iOS & Apple TV
+Tag: purpose::extension, role::developer, compatible::ios7, compatible::ios8, compatible::ios9
+Author: Matthias Ringwald <tickets@btstack.uservoice.com>
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=hidsupportData
+Dev: mringwald
+Name: hid-support
+Sponsor: thebigboss.org <http://thebigboss.org>
+
+Package: ch.ringwald.springboardaccess
+Version: 0.3-5
+Architecture: iphoneos-arm
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 148
+Depends: mobilesubstrate (>= 0.9.5000), firmware (<< 4.0) | libstatusbar (>= 0.9.7)
+Filename: debs/ch.ringwald.springboardaccess.deb
+Size: 10372
+MD5sum: 81ae62aaaa0f1d94bd974cbc773a242e
+SHA1: 92145c16fb849e8333adb1e946136ec24f1b1802
+SHA256: e71dc69480338ecfa46a834fdfd3f1d4b6cf5f22a9e03e31e86493fc59cb7191
+Section: Development
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=springboardaccessData
+Description: Controls status bar icons from daemons
+Author: Matthias Ringwald <iphone@ringwald.ch>
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=springboardaccessData
+Dev: mringwald
+Name: SpringBoardAccess
+Sponsor: thebigboss.org <http://thebigboss.org>
+
+Package: com.a3tweaks.flipswitch
+Version: 1.0.16
+Architecture: iphoneos-arm
+Maintainer: rpetrich & a3tweaks <rpetrich+flipswitch@gmail.com>
+Installed-Size: 2408
+Depends: mobilesubstrate (>= 0.9.5001), com.rpetrich.rocketbootstrap (>= 1.0.9) | firmware (<< 7.0)
+Conflicts: com.rpetrich.donotdisturbtoggle (<= 1.0-1), com.jerryen.rotationlockflipswitch, com.jakeashacks.realcc (<< 1.0.2)
+Replaces: com.jerryen.rotationlockflipswitch, tw.garynil.ccfixer93, tw.hiraku.nightshift, com.jakeashacks.realcc (<< 1.0.2)
+Provides: com.jerryen.rotationlockflipswitch, tw.garynil.ccfixer93, tw.hiraku.nightshift
+Filename: debs/com.a3tweaks.flipswitch.deb
+Size: 172170
+MD5sum: d1c2fe7c40e383e2f0204acac2aa181c
+SHA1: 2947fce4424a8d3f6e1ff47c1dcc7027f637de88
+SHA256: 2382d8639a94cf4d83b4566620feabb95d346ba1d5a521e08599485ae333942e
+Section: System
+Homepage: https://rpetrich.com/cydia/flipswitch/
+Description: Centralized toggle system for iOS
+Tag: purpose::extension, role::developer
+Author: rpetrich <rpetrich+flipswitch@gmail.com>
+Depiction: https://rpetrich.com/cydia/flipswitch/
+Dev: flipswitch
+Icon: file:///Applications/Preferences.app/icon-table.png
+Name: Flipswitch
+
+Package: com.autopear.installipa
+Version: 3.4.1-1
+Architecture: iphoneos-arm
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 238
+Depends: firmware (>= 4.0)
+Filename: debs/com.autopear.installipa.deb
+Size: 76094
+MD5sum: 797e92a18850b280b3a58a6fa6639f96
+SHA1: 7a0e2e3405636632c63fdd82427b16c3c2fd9a6d
+SHA256: 98cb4edc25f0047e36283dbb3b18f0221196896281c63ef24c16aeaa41932c0b
+Section: Utilities
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=ipainstallerconsoleDp
+Description: Install IPA from the command line
+Tag: purpose::console, role::enduser, compatible::ios7, compatible::ios8
+Author: Merlin <lonelystars@gmail.com>
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=ipainstallerconsoleDp
+Dev: lonelystars
+Name: IPA Installer Console
+Sponsor: thebigboss.org <http://thebigboss.org>
+
+Package: com.bd452.bypass
+Version: 2.0.0-1
+Architecture: iphoneos-arm
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 80
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 5.0), libactivator, com.bd452.libpass
+Filename: debs/com.bd452.bypass.deb
+Size: 6964
+MD5sum: 08670cf890de6d0ebb72fffb61fd4f57
+SHA1: 9d7f21158f286060be263606b1e065f039302e46
+SHA256: a343127df34b416ccb1b2d969b962fb767d1530ffd2103aa3d6b1eeff765b872
+Section: Tweaks
+Priority: optional
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=bypassDp
+Description: Bypass your passcode with Activator
+Tag: purpose::extension
+Author: bd452 <bryce.dougherty@gmail.com>
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=bypassDp
+Dev: bd452
+Icon: file:///Library/Activator/Listeners/com.bd452.bypass/Icon-small@2x.png
+Name: ByPass
+Sponsor: thebigboss.org <http://thebigboss.org>
+
+Package: com.bd452.libpass
+Version: 2.2.0-2
+Architecture: iphoneos-arm
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 132
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 5.0), preferenceloader
+Filename: debs/com.bd452.libpass.deb
+Size: 35314
+MD5sum: ad9350b8c8379736bc281b2e3c27f2b9
+SHA1: 11bd99c7cb4b17b845831f935471d21a04aa65d2
+SHA256: 0a6772b1c320d5edd1699f3f97312d18b31025486b1b8c0685406f346c8af70d
+Section: Development
+Priority: optional
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=libpasswordDp
+Description: Library for the iOS Passcode
+Tag: purpose::library, role:developer
+Author: B Dougherty & E Frederickson <bryce.dougherty@gmail.com>
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=libpasswordDp
+Dev: bd452
+Icon: file:///Library/PreferenceBundles/libPassPrefs.bundle/libPassPrefs@2x.png
+Name: libPassword
+Sponsor: thebigboss.org <http://thebigboss.org>
+
+Package: com.blackcrafter.coloredknob
+Version: 1.3-1
+Architecture: iphoneos-arm
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 136
+Depends: firmware (>= 4.0), mobilesubstrate, preferenceloader
+Filename: debs/com.blackcrafter.coloredknob.deb
+Size: 125128
+MD5sum: 160b3670912c8b0009f8310fd7795192
+SHA1: 0bdb1c6e045563af5f95ed78efc8eea9e0b612d2
+SHA256: 9ea3c8080b4b3ce270cfaaee471d4dfa1436c42560d67c289057792551e9dbd7
+Section: Tweaks
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=coloredknobDp
+Description: change unlock slider knob colors/shape
+Tag: purpose::extension, role::enduser
+Author: c0d3 <blackcrafter@me.com>
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=coloredknobDp
+Dev: blackcrafter
+Icon: file:///Library/PreferenceLoader/Preferences/ColoredKnob/Icon@2x.png
+Name: ColoredKnob
+Sponsor: thebigboss.org <http://thebigboss.org>
+
+Package: com.booksbar.ios6
+Version: 1.2.2
+Architecture: iphoneos-arm
+Maintainer: BooksBar
+Installed-Size: 104
+Depends: mobilesubstrate, firmware (>= 5.0)
+Filename: debs/com.booksbar.ios6.deb
+Size: 6404
+MD5sum: 9d7ed0a837e6795c6c7973e5816e243c
+SHA1: 20a447da39a7eb43f2a4d10450ccd55f584c5b63
+SHA256: 3b6cb472563a36980b1069d376a6e3cb07bb18bdd648c4a0514ec53deccd1ede
+Section: Tweaks
+Description: Two small repairs to the iBooks reading view. The status bar comes back: the reading view fades it to nothing but still leaves a 20pt band for it, so the top of the screen was a black strip with no clock and no battery. And the column of printed page numbers down the left is removed - not just the digits, the whole gutter - with the text widened to take the space back.
+Author: BooksBar
+Name: BooksBar
+
+Package: com.bookslag.ios6
+Version: 1.1.0
+Architecture: iphoneos-arm
+Maintainer: BooksLag
+Installed-Size: 104
+Depends: mobilesubstrate, firmware (>= 6.0)
+Filename: debs/com.bookslag.ios6.deb
+Size: 12204
+MD5sum: f65d81b86ac319bd3bc9d462100abaf5
+SHA1: ea9f1037709082e15c8d2f156763bc28e4cd9caa
+SHA256: abb78d2e244ccd1fb8777e37455d5b72c548cb62dfd061fc2f140cd267bf4019
+Section: Tweaks
+Description: Fixes the multi-second freezes when reading with scrolling in iOS 6 iBooks on a page with highlights. After every scroll stop iBooks re-rendered every highlighted line of the chapter into a fresh image on the main thread - 539 lines and about 2.3 seconds on a page with 37 highlights, although nothing had changed. This caches each line's image by its geometry and annotation and hands it back instead of rendering again. Measured: 2300 ms down to about 240 ms per refresh.
+Author: BooksLag
+Name: BooksLag
+
+Package: com.chpwn.iconsupport
+Version: 1.11.1
+Architecture: iphoneos-arm
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 244
+Pre-Depends: firmware (>= 3.0)
+Depends: mobilesubstrate, firmware (>= 6.0) | jp.ashikase.bugfix.stuckpages, firmware (>= 6.0) | jp.ashikase.bugfix.duplicateicons
+Filename: debs/com.chpwn.iconsupport.deb
+Size: 34336
+MD5sum: b389a4f9f784caed46cebe5c29c4c080
+SHA1: cc5295f30c67e0aad289e68cb1602fb8d70ea6ba
+SHA256: a8c7e10d1edf8889ec41658616483851fcd1d9db00089b48aeb521286ed69d4f
+Section: Development
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=iconsupportData
+Description: Support library for safe icon tweaks.
+Tag: role::developer, purpose::extension, compatible::ios7, compatible::ios8, compatible::ios9, compatible::ios10, compatible::ios11, compatible::ios12
+Author: Lance Fetters (ashikase) <support@ashikase.com>
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=iconsupportData
+Dev: ashikase
+Name: IconSupport
+Sponsor: thebigboss.org <http://thebigboss.org>
+
+Package: com.chpwn.weeloader
+Version: 1.4-4
+Architecture: iphoneos-arm
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 99
+Pre-Depends: firmware (>= 5.0)
+Depends: mobilesubstrate
+Filename: debs/com.chpwn.weeloader.deb
+Size: 19312
+MD5sum: f405c3905c5d914132b541bf45bb4a0d
+SHA1: 7cb4fbaa7184f303136c7cf534dbc76d4a2ee3f0
+SHA256: 69e50a01c3ece497608963006f64a52b3beb3af3a9279e55427fa543b5a0e531
+Section: Development
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=weeloaderDp
+Description: Weeeeeeeeeee! Load Wee apps safely.
+Tag: role::developer, purpose::extension, ios7support::1, ios8support::1
+Author: joedj <weeloader@joedj.net>
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=weeloaderDp
+Dev: joejordan
+Name: WeeLoader
+Sponsor: thebigboss.org <http://thebigboss.org>
+
+Package: com.controlsix.ios6
+Version: 0.19.81
+Architecture: iphoneos-arm
+Maintainer: ControlSix
+Installed-Size: 1440
+Depends: mobilesubstrate, firmware (>= 6.0), com.a3tweaks.flipswitch, openssh, com.legacyios.screenrecorder (>= 0.1.9)
+Conflicts: com.controlsix.torchboost
+Filename: debs/com.controlsix.ios6.deb
+Size: 458950
+MD5sum: 7f4374b51760c5a441f4c04338aa8fa4
+SHA1: f4af747ac29621b6e8f4c2f2ac378af2ab9b69a5
+SHA256: cc27b61dc68b1b1f03f926bf9ee15c9a277fc179d264c4d75778df4036281ae9
+Section: Tweaks
+Description: An iOS 7-style bottom control panel for iOS 6, rendered in the linen of Notification Center. Includes a single row of system controls with ScreenRecorderIOS6 integration, app-switcher-style media controls, dynamic track scrubbing for system players, YouTube and Telegacy, metallic sliders, brightness, volume and quick shortcuts.
+Author: ControlSix
+Name: ControlSix
+
+Package: com.filippobiga.springtomize2-icons
+Version: 1.0-1
+Architecture: iphoneos-arm
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 88
+Depends: firmware (>= 5.0)
+Replaces: com.filippobiga.springtomize2 (<< 1.3-3)
+Filename: debs/com.filippobiga.springtomize2-icons.deb
+Size: 67982
+MD5sum: 20a4640882af0a5a837f2d52997643c3
+SHA1: 7386fcd537dc33afd2b68ff5f884db9ae76e7033
+SHA256: 48254ccfaf26fbae5d4e86edaf357616fbd45f429ea47a223179e07ee66a6e56
+Section: Addons
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=springtomize2Dp
+Description: Settings Icons for Springtomize2
+Tag: role::developer
+Author: FilippoBiga <filippobiga.dev@gmail.com>
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=springtomize2Dp
+Dev: filippobiga
+Icon: file:///Applications/springtomizeapp.app/Icon.png
+Name: Springtomize2-Icons
+Sponsor: thebigboss.org <http://thebigboss.org>
+
+Package: com.filippobiga.springtomize2-localizations
+Version: 1.0.1
+Architecture: iphoneos-arm
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 222
+Depends: firmware (>= 5.0)
+Replaces: com.filippobiga.springtomize2 (<< 1.3-3)
+Filename: debs/com.filippobiga.springtomize2-localizations.deb
+Size: 56766
+MD5sum: e1489cee7e98b179f07427386c3b063c
+SHA1: 2c8e5925324a5c0dab58809c802ffe2e2c51672d
+SHA256: a637c415b3fa6e3629806b41de16ba974fafbd746a73e127e044b2e94d272d22
+Section: Addons
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=springtomize2Dp
+Description: Localizations for Springtomize2
+Tag: role::developer
+Author: FilippoBiga <filippobiga.dev@gmail.com>
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=springtomize2Dp
+Dev: filippobiga
+Icon: file:///Applications/springtomizeapp.app/Icon.png
+Name: Springtomize2-Localizations
+Sponsor: thebigboss.org <http://thebigboss.org>
+
+Package: com.hackyouriphone.springtomize2
+Version: 1.4.5-1
+Architecture: iphoneos-arm
+Maintainer: iLeoLion <repo@hackyouriphone.org>
+Depends: firmware (>= 5.0), mobilesubstrate, preferenceloader, com.filippobiga.springtomize2-icons, com.filippobiga.springtomize2-localizations
+Conflicts: com.filippobiga.springtomize
+Filename: debs/com.hackyouriphone.springtomize2.deb
+Size: 172240
+MD5sum: 9606f2b7eb5730f49572efb420176e42
+SHA1: 126f6e6c370e859a88ea6f21063ad86398536be7
+SHA256: 6e1da898246eaef1a083c0881a43cbae215c9c8cc144dc9f2f4adf60c232125d
+Section: HYI - Tweaks
+Description: SpringBoard, the way you want it. All over again.
+Author: FilippoBiga <repo@hackyouriphone.org>
+Depiction: http://repo.hackyouriphone.org/depiction/depiction.php?filename=springtomize2
+Name: Springtomize 2 - iOS 5 & 6
+
+Package: com.ios6fans.store
+Version: 0.1.26
+Architecture: iphoneos-arm
+Maintainer: iOS6Fans
+Installed-Size: 84148
+Depends: firmware (>= 6.0), dpkg
+Filename: debs/com.ios6fans.store.deb
+Size: 11412
+MD5sum: 89b8acb9fc3e5ef68a5e44911c4aea18
+SHA1: a80117eaf93e4f9daaf31c18585fdbef71d19421
+SHA256: d5eb05d447402fe4c220d0934732845a9c7854b3ae4aac7a5ee193921d2c995f
+Section: Utilities
+Description: Native iOS 6 catalogue for iOS6Fans tweaks and apps, with verified DEB and IPA installation.
+Author: iOS6Fans
+Name: ios6fans
+
+Package: com.jamied360.ncsettings
+Version: 1.7.1
+Architecture: iphoneos-arm
+Maintainer: poetic_folly <poetic_folly@modmyi.com>
+Depends: firmware (>= 5.0), mobilesubstrate, com.chpwn.weeloader, preferenceloader
+Filename: debs/com.jamied360.ncsettings.deb
+Size: 107200
+MD5sum: e085437e6324e54172c8b650ee78348b
+SHA1: f1178b80435bd4ac7d374766e3b69d36e285865e
+SHA256: 6c0c8510c4537a1c9684582582ab9f4f5a5a89d7ae5c3e439209717d862e42ff
+Section: Addons (NotificationCenter)
+Priority: extra
+Homepage: http://modmyi.com/info/ncsettings.php
+Description: NCSettings is a sleek Notification Center toggle widget
+Author: JamieD360 <jamied360support@live.co.uk>
+Depiction: http://modmyi.com/info/ncsettings.d.php
+Name: NCSettings
+Sponsor: ModMyi.com <http://modmyi.com/forums/index.php?styleid=31>
+
+Package: com.koutsie.melder
+Version: 0.9.9+8
+Architecture: iphoneos-arm
+Maintainer: koutsie <thesauna@ik.me>
+Installed-Size: 5372
+Depends: firmware (>= 3.0), firmware (<< 14.0)
+Filename: debs/com.koutsie.melder.deb
+Size: 78142
+MD5sum: 49cc38bc2471c2ef42ba536527095d73
+SHA1: cc6226a253bd6cff6fa3ba8346d12896532f3d45
+SHA256: 0a42f1c96bc714b0a334c8aeac82689c96d3fbb0bc74a04bef06d289b39e5c33
+Section: Packaging
+Description: Package manager and root terminal.
+Author: koutsie <thesauna@ik.me>
+Name: Melder
+
+Package: com.legacyios.googletranslatefix
+Version: 0.1.0
+Architecture: iphoneos-arm
+Maintainer: Legacy iOS
+Installed-Size: 40
+Depends: mobilesubstrate, firmware (>= 6.0)
+Filename: debs/com.legacyios.googletranslatefix.deb
+Size: 5148
+MD5sum: afccdd208e30d172a73fcc871889e791
+SHA1: 526cade16592abe96fcf87d7ea8143d0b0a332aa
+SHA256: fab810e5d24c25b3accf459c85bb2e2173a85abcc66f084a040741e91da5f360
+Section: Tweaks
+Description: Restores text translation in legacy Google Translate on iOS 6. Scoped to Google Translate; no proxy, logging or account access.
+Author: Legacy iOS
+Name: Google Translate Fix
+
+Package: com.legacyios.migrator
+Version: 0.12.7
+Architecture: iphoneos-arm
+Maintainer: Migrator Project
+Installed-Size: 852
+Depends: firmware (>= 5.0), openssh
+Filename: debs/com.legacyios.migrator.deb
+Size: 196150
+MD5sum: 35522b5a162e6f0d1ec4b7af74242820
+SHA1: c00b993309be15188dfe6d402582c0156e13bb8d
+SHA256: 4ef087f53dbba706a914e3e629759d9877a895cf1e7700fb16df1d969409d0b6
+Section: Utilities
+Description: Safe on-device application and data migration for jailbroken iOS 5 and iOS 6 devices.
+Author: Migrator Project
+Name: Migrator
+
+Package: com.legacyios.screenrecorder
+Version: 0.1.9
+Architecture: iphoneos-arm
+Maintainer: Legacy iOS Community
+Installed-Size: 256
+Depends: mobilesubstrate, firmware (>= 6.0)
+Filename: debs/com.legacyios.screenrecorder.deb
+Size: 46930
+MD5sum: c568f2c40df9cc6bc8d2ce8d708563ac
+SHA1: 4b2f21b73d0f6d9289dbe5fbd34dcf8904dba8d3
+SHA256: b331232f0d26c4ce124c03bf67dd41415b630cd8351eacc7c738c4a8ec113b40
+Section: Tweaks
+Description: Lightweight system-wide screen recording for jailbroken iOS 6. Long-press the battery to start or stop an MP4 recording and optionally show touch indicators. Recordings are saved to Photos. No audio is captured.
+Author: Legacy iOS Community
+Name: Screen Recorder
+
+Package: com.legacystore.ios6
+Version: 0.1.0~alpha2
+Architecture: iphoneos-arm
+Maintainer: LegacyStore contributors
+Installed-Size: 118
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 6.0), firmware (<< 7.0)
+Conflicts: com.victorlobe.appstorefix, com.skyglow.itunesstorex, net.nekokawa.appstorefix, net.nekokawa.storeetcfix, net.nekokawa.storeloginfix, net.nekokawa.storesslfix
+Filename: debs/com.legacystore.ios6.deb
+Size: 19906
+MD5sum: 25b2a452f9cf4d85e56534c9c8cf0c20
+SHA1: d07bf239495e52b52ed74d8a3ac912dd0610e6c2
+SHA256: 2e809331316070b3b7af290a16d51b5df567188308acb7c37c176add3c342efc
+Section: Tweaks
+Priority: optional
+Description: App Store connectivity, storefront and download-request fixes for iOS 6.
+ Supports requests for new free apps as well as existing purchases, subject to Apple availability and authorization.
+ Experimental first release; verified on one iPhone 5 running iOS 6.1.4 with existing store compatibility tweaks.
+Author: LegacyStore contributors
+Name: LegacyStore
+
+Package: com.leo.claude
+Version: 1.1
+Architecture: iphoneos-arm
+Maintainer: Leo VZA
+Depends: firmware (>= 6.0)
+Filename: debs/com.leo.claude.deb
+Size: 794
+MD5sum: 32c4d5d977fe27c9c2f19adcba8106b2
+SHA1: a3ac6131b65923268b62d6a818e67586b73ddf9d
+SHA256: cd2bc5237ac40be28497887da4af962548887efd28165e7fb1fe51f7bdfb232b
+Section: Utilities
+Description: Native Claude client for iOS 6. Chat with Claude using your own Anthropic API key. Requires a recent TLS tweak.
+Author: Leo VZA
+Icon: file:///Applications/Claude.app/Icon.png
+Name: Claude
+
+Package: com.locksix.ios6
+Version: 0.1.7
+Architecture: iphoneos-arm
+Maintainer: Lock and Play
+Installed-Size: 144
+Depends: mobilesubstrate, firmware (>= 6.0), firmware (<< 7.0), com.controlsix.ios6 (>= 0.19.69)
+Filename: debs/com.locksix.ios6.deb
+Size: 47950
+MD5sum: ea6128034a1c30a889bc18c60d31eaae
+SHA1: 2c1fe453227aea942f0b72e665375266f02239ed
+SHA256: 31441d83bebdaacfde5a48856b984aed06a5bc361d6a44eeb29b82fc54e60bbf
+Section: Tweaks
+Description: Compact glossy music controls above slide to unlock. A separate lock-screen companion to ControlSix; keeps paused playback accessible and supports its YouTube and Telegacy seek bridge.
+Author: Lock and Play
+Name: Lock and Play
+
+Package: com.modmyi.alwaysclose
+Version: 3.1
+Architecture: iphoneos-arm
+Maintainer: poetic_folly <poetic_folly@modmyi.com>
+Depends: mobilesubstrate
+Filename: debs/com.modmyi.alwaysclose.deb
+Size: 126948
+MD5sum: 7cb5d210bfe7d10fb8840fafb3ca66a8
+SHA1: 256721044ef4c15c6701c63c60a73859284c750d
+SHA256: 9492bf7cb5ec9a350b0a02978d9c26e36011f63f162a756c2a24da9ff1f9a394
+Section: Tweaks
+Priority: extra
+Homepage: http://modmyi.com/info/alwaysclose.php
+Description: No need to hold your icon in wiggle mode to close it in Appswitcher, as it always show the close button
+Author: ihkltc <ihkltc@gmail.com>
+Depiction: http://modmyi.com/info/alwaysclose.d.php
+Name: AlwaysClose
+Sponsor: ModMyi.com <http://modmyi.com/forums/index.php?styleid=31>
+
+Package: com.modmyi.brightnessfixforios6
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: poetic_folly <poetic_folly@modmyi.com>
+Depends: mobilesubstrate
+Filename: debs/com.modmyi.brightnessfixforios6.deb
+Size: 3420
+MD5sum: 8ea2ef61830d40f5be9dce7bccc2106d
+SHA1: 317ac470d2e2b83b6eb22dd74b3ff2b97e22e467
+SHA256: 316924e933043a56dfda2785105711f05925f8cb9604001eadd686e315948c81
+Section: Tweaks
+Homepage: http://modmyi.com/info/brightnessfixforios6.php
+Description: Restores the screen brightness level after a respring.
+Author: Jonas Gessner <ask.maxner@hotmail.com>
+Depiction: http://modmyi.com/info/brightnessfixforios6.d.php
+Name: BrightnessFix for iOS 6
+Sponsor: ModMyi.com <http://modmyi.com/forums/index.php?styleid=31>
+
+Package: com.necytdamu.onesixgdps
+Version: 1.0.4.1
+Architecture: iphoneos-arm
+Maintainer: N3xtery
+Installed-Size: 39648
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.necytdamu.onesixgdps.deb
+Size: 1864884
+MD5sum: cbbddd44bac868286310ede784a4a8c9
+SHA1: 142288cf0dcdbb02dbc189eb770d3273beceefcf
+SHA256: f9f782ec99983987c4a71fa45dd4f6d680b1ac18d183407d9b589cdf70c46733
+Section: Games
+Description: Geometry Dash 1.6 connected to a private server and including some modifications, such as custom songs, accounts and many other convenient features and fixes.
+Author: N3xtery
+Icon: file:///Applications/Onesixgdps.app/Icon.png
+Name: 1.6 GDPS
+
+Package: com.officialscheduler.mterminal
+Version: 1.4-5
+Architecture: iphoneos-arm
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 325
+Depends: firmware (>= 4.0), system-cmds
+Filename: debs/com.officialscheduler.mterminal.deb
+Size: 844
+MD5sum: b8fe9efbe630ef2d7160ab22c3283d05
+SHA1: 43e9230c7de0023defa95d3afac99a74a14d1a89
+SHA256: de33347ccafd56b92a6b400b5a2baacb1441af763d1c1da0e9052a3116de36d5
+Section: Utilities
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=mterminalDp
+Description: A MobileTerminal fork
+Tag: purpose::uikit, compatible::ios7, compatible::ios8, compatible::ios9
+Author: lordscotland <admin@officialscheduler.com>
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=mterminalDp
+Dev: officialscheduler
+Icon: file:///Applications/MTerminal.app/Icon.png
+Name: MTerminal
+Sponsor: thebigboss.org <http://thebigboss.org>
+
+Package: com.repoxox.icleanerpro
+Version: 7.7.0
+Architecture: iphoneos-arm
+Maintainer: thuan_vn <thuanvodka@gmail.com>
+Depends: firmware (>= 4.0), apt7, findutils, shell-cmds
+Conflicts: org.altervista.exilecom.icleaner
+Replaces: org.altervista.exilecom.icleaner
+Filename: debs/com.repoxox.icleanerpro.deb
+Size: 122078
+MD5sum: 6929cb5d357e8213a1e84c00693da5c1
+SHA1: bcba585dc050042fae1ba6e7a5d419ce938e3748
+SHA256: 6f04c99e30dafacceab75bf9809204f3b683e2f14776b27876bd92c7f4279178
+Section: Utilities
+Homepage: https://repoxox.github.io
+Description: The first real iOS system cleaner & optimizer
+Author: Ivano Bilenchi <support@ib-soft.net>
+Icon: file:///Applications/iCleaner.app/Icon.png
+Name: iCleaner Pro
+
+Package: com.rpetrich.emphasize
+Version: 0.2.1
+Architecture: iphoneos-arm
+Maintainer: Ryan Petrich <rpetrich+emphasize@gmail.com>
+Installed-Size: 28
+Depends: mobilesubstrate, firmware (>= 5.0), applist (>= 1.5.3)
+Filename: debs/com.rpetrich.emphasize.deb
+Size: 6896
+MD5sum: fa96c5446dcfd945322c21e6e5cc97bb
+SHA1: 5dcadc53406e8f4d24f3ce535180e582acf77935
+SHA256: 51352d5d3331fdd4adf568084941fd2eead756b7672d62634095d016e6911696
+Section: Tweaks
+Description: Customizable control color schemes
+Author: Ryan Petrich <rpetrich+emphasize@gmail.com>
+Depiction: http://rpetri.ch/cydia/emphasize/
+Dev: rpetrich
+Icon: file:///System/Library/PreferenceBundles/Wallpaper.bundle/icon.png
+Name: Emphasize
+Website: http://rpetri.ch/cydia/emphasize/
+
+Package: com.rpetrich.rocketbootstrap
+Version: 1.0.10~beta1
+Architecture: iphoneos-arm
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 596
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 3.0)
+Filename: debs/com.rpetrich.rocketbootstrap.deb
+Size: 67166
+MD5sum: 59822d1c3a05f12c1ffb7f63c9d7258a
+SHA1: 1b74f0e7a36c134c9176e9f31a0a32af2aacd488
+SHA256: d5e8d052d04453c3f60d6efab36046ae2587fc846ed1dc78875ba33e467b7979
+Section: Tweaks
+Homepage: https://www.rpetrich.com/cydia/rocketbootstrap/beta/
+Description: Support library allowing tweaks to communicate with sandboxed processes
+Tag: purpose::extension, role::developer
+Author: Ryan Petrich <rpetrich+rocketbootstrap@gmail.com>
+Depiction: https://www.rpetrich.com/cydia/rocketbootstrap/beta/
+Dev: rpetrich
+Name: RocketBootstrap
+Sponsor: thebigboss.org <http://thebigboss.org>
+
+Package: com.skyglow.mapsx
+Version: 5.1.2
+Architecture: iphoneos-arm
+Maintainer: Requis, Preloading, Pod
+Installed-Size: 436
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 6.0)
+Filename: debs/com.skyglow.mapsx.deb
+Size: 195690
+MD5sum: a354337bc6ab5cb3a59f9e6ad56fdfad
+SHA1: 4c8eb0e9b89f650d729a5ea0f31aeb5d7fc89e50
+SHA256: 8a1e84300cba36a120bb7d7a7ecdec3f3cbaac8b1b7c0a7bed98e5d9c60e7da0
+Section: Tweaks
+Description: This tweak fixes Apple Maps and any MapView in the system (asking Siri for location...).
+Author: Requis, Preloading, Pod
+Depiction: http://cydia.skyglow.es/depictions/com.skyglow.mapsx/depictions/index.html
+Icon: file:///Library/Application%20Support/com.skyglow.mapsx/MapsX-Icon.png
+Name: MapsX
+
+Package: com.skyglow.tlsfix
+Version: 1.3
+Architecture: iphoneos-arm
+Maintainer: nfzerox, Requis
+Depends: mobilesubstrate
+Conflicts: com.tlsfix
+Filename: debs/com.skyglow.tlsfix.deb
+Size: 3323634
+MD5sum: 3790b6f805e81e397c06aa78666057c7
+SHA1: e0aa3c76433e8f469279e10284b6d4b95774c150
+SHA256: 610225694fd279fbdfe3738700205a1636d7d2c32201162bdff3a001594a26cc
+Section: Tweaks
+Description: Fixes SSL/TLS protocols and communications from iPhoneOS 2 to iOS 9, so that these devices can talk to any modern cypher-enabled server or service again.
+Author: nfzerox, Requis
+Name: TLSFix
+
+Package: com.slugrail.ipainstaller.pok
+Version: 3.24
+Architecture: iphoneos-arm
+Maintainer: 鸡精人
+Depends: firmware (>= 5.0), com.autopear.installipa (>= 3.4)
+Filename: debs/com.slugrail.ipainstaller.pok.deb
+Size: 740
+MD5sum: 8a8ec52b7160126abf6e2a08730ef901
+SHA1: 490fc824d7d33ee9803fe566d78b73c10ddd8676
+SHA256: 7f7f7e69216b51a5e9bb08cbfb4bc0ace283b5d90ffe190bc2d5b3b19a8c6e8f
+Section: 系统工具
+Tag: purpose::uikit, role::enduser
+Author: 鸡精人
+Icon: file:///Applications/IPA_Installer.app/Icon.png
+Name: IPA Installer hack
+
+Package: com.sqmrak.exteria
+Version: 3.2.0-stable
+Architecture: all
+Maintainer: sqmrak
+Depends: firmware (>= 5.0)
+Filename: debs/com.sqmrak.exteria.deb
+Size: 2532
+MD5sum: a94dd9dac154673b5bac0f6b4468c90a
+SHA1: 123c4388589378f60d21cb1053def49808fa4b6e
+SHA256: fa6d0cfb872631ca421b5b91f6161443462b3de50b5da72da5aa284a86813a47
+Section: Messaging
+Priority: optional
+Description: native telegram client for jailbroken iOS 5+ (armv7 + arm64)
+Author: sqmrak
+License: GPL-3.0-only
+Name: Exteria
+
+Package: com.statusx.ios6
+Version: 1.6.8
+Architecture: iphoneos-arm
+Maintainer: StatusX
+Installed-Size: 264
+Depends: mobilesubstrate, preferenceloader, firmware (>= 5.0)
+Filename: debs/com.statusx.ios6.deb
+Size: 41668
+MD5sum: 80c53fffc45118f16e1b1372aaf9197c
+SHA1: 89498bbc8924388b890b0033510850a3cf383498
+SHA256: 3665aed6c1e96f66c99a6125d30e1076afed033c84a9ae4e146eb66e7beda361
+Section: Tweaks
+Description: Turns the carrier name in the iOS 6 status bar into a live readout. Choose one in Settings: the date, frame rate, CPU load, memory as a percentage or in megabytes, network throughput, signal strength in dBm, battery current in milliamps, free space, or small multitasking app icons. Leave it on Carrier and nothing is touched.
+ .
+ The frame rate is measured inside whichever app is on screen, so it reports what you are actually looking at rather than SpringBoard idling at 60 - which is also why that one mode is not meant to be left on all day.
+ .
+ Everything stops while the screen is off, the date only wakes up at midnight, and the reading is not redrawn while no status bar is visible. Signal strength arrives with the status bar data and costs nothing at all.
+Author: StatusX
+Name: StatusX
+
+Package: com.tubereplacer.ios6
+Version: 2.1.5+privacy1
+Architecture: iphoneos-arm
+Maintainer: TubeReplacer Addon
+Installed-Size: 1800
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 5.0), firmware (<< 11.0)
+Conflicts: bag.xml.tuberepair, dev.preloading.tubereplacer
+Replaces: dev.preloading.tubereplacer
+Filename: debs/com.tubereplacer.ios6.deb
+Size: 607730
+MD5sum: 79351ec02b71808050189dc1f012f321
+SHA1: 9c0944d074e8d3928c610b97eb7ccee499f60654
+SHA256: dac039845068e60e651ab913f2b6cdf39073b241210fa9fd9cecb0f8baf7b26b
+Section: Tweaks
+Description: TubeReplacer for legacy YouTube with personalized Shorts, Shorts search, likes, sharing and comments, a ten-video home feed, resume positions, background playback and double-tap seeking.
+Author: TubeReplacer Addon
+Icon: file:///Library/PreferenceBundles/TubeReplacerPrefs.bundle/icon@full.png
+Name: TubeReplacer Addon v2.1.5
+
+Package: com.victorlobe.veteris
+Version: 4.1.3
+Architecture: iphoneos-arm
+Maintainer: Victor
+Installed-Size: 6408
+Depends: firmware (>= 5.0), com.victorlobe.veterishelper
+Conflicts: com.ixmoe.1pwn.veteris, moe.yzu.veterishelper
+Replaces: com.ixmoe.1pwn.veteris, moe.yzu.veterishelper
+Filename: debs/com.victorlobe.veteris.deb
+Size: 1440
+MD5sum: 260b6b4d9a56bebb2c1cdc27426f001d
+SHA1: 5eeb87b08aef7edd229743f7c9b5abeb1f4fd837
+SHA256: cfbcbec45f412faeae2a8400d8ca0d026c07093fd7c65468d762f155466f2d2b
+Section: Utilities
+Homepage: http://www.veteris.victorlobe.me/
+Description: Welcome back!
+Author: Victor
+Compatibility: iOS 5.0+
+Depiction: http://repo.victorlobe.me/depictions/depiction.html?id=com.victorlobe.veteris
+Icon: file:///Applications/Veteris.app/AppIcon57x57@2x.png
+Name: Veteris
+
+Package: com.victorlobe.veterishelper
+Version: 1.3.2
+Architecture: iphoneos-arm
+Maintainer: Victor
+Installed-Size: 244
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: com.ixmoe.1pwn.veteris, moe.yzu.veterishelper
+Replaces: com.ixmoe.1pwn.veteris, moe.yzu.veterishelper
+Filename: debs/com.victorlobe.veterishelper.deb
+Size: 87340
+MD5sum: 35bb4709eca78542b58fe2484977a24b
+SHA1: e5ec815758b4ca40643c3277a4744d3bf4066693
+SHA256: 4064820c89be26f7e606a98a9d65bbc2e2e9394cc87ff2c4b61cc1929577aa81
+Section: Utilities
+Homepage: http://www.veteris.victorlobe.me/
+Description: Veteris's little friend.
+Author: Victor
+Compatibility: iOS 5.0+
+Depiction: http://repo.victorlobe.me/depictions/depiction.html?id=com.victorlobe.veterishelper
+Icon: file:///Library/Application%20Support/com.victorlobe.veterishelper/icon.png
+Name: Veteris Helper
+
+Package: com.vlesscore.app
+Version: 0.6.6-1
+Architecture: iphoneos-arm
+Maintainer: notfence
+Depends: firmware (>= 5.0)
+Filename: debs/com.vlesscore.app.deb
+Size: 3899810
+MD5sum: 3c5e9e95b2b525c8eb421eaeabb0023e
+SHA1: 68a746e04fb231c723c7d121ae621e026f0de2cc
+SHA256: 6317432cb34caab3d1c868186e4fb74e6e3d7981329697d712600966c32e05b7
+Section: Networking
+Priority: optional
+Description: TCP proxy app for VLESS, Trojan, VMess, Shadowsocks and SOCKS5
+Author: notfence
+Name: vless-core
+
+Package: eu.heinelt.ifile
+Version: 2.2.0-1
+Architecture: iphoneos-arm
+Maintainer: Carsten Heinelt <ifile@iphone.heinelt.eu>
+Installed-Size: 20224
+Depends: file-cmds, zip, unzip, p7zip, gzip, bzip2, unrar, diskdev-cmds
+Filename: debs/eu.heinelt.ifile.deb
+Size: 1278
+MD5sum: 219dbdbabb564ae3be8f0bf6ff3465aa
+SHA1: 89e4108720818402ee3e750e56594502600c3a68
+SHA256: f9f9fae40ef5ea7e1360ee165c9944c56c99cab0b89f72f58ef5b0c705fe4d25
+Section: System
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=ifileData
+Description: A File Manager and Viewer. iFile is a file manager runnning under user root. It allows fast navigation through the iPhone file system. It allows direct viewing of files of various types, e.g. movies, sound, text, HTML, Microsoft types, PDF, ZIP. For PDF files direct jumping to pages is possible. ZIP packing and unpacking is also supported. Files can be sent as email attachments. Text files and property lists can be edited. Folders and files can be bookmarked. In addition, files can be uploaded and downloaded from iFile's built-in web server.
+Tag: purpose::uikit, cydia::commercial
+Author: Carsten Heinelt <ifile@iphone.heinelt.eu>
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=ifileData
+Dev: carsten
+Name: iFile
+
+Package: gsmicon
+Version: 4.0-2
+Architecture: iphoneos-arm
+Essential: yes
+Maintainer: Cydia.vn <repo@cydia.vn>
+Filename: debs/gsmicon.deb
+Size: 704
+MD5sum: 36b4690be9e46e13e574998a5ef12e8b
+SHA1: 805f4a1ca78b90acaa8b113a530e204538f2c500
+SHA256: f18b409b5a3f8e603a418a5b7631affb5619b4ed40eb173f1a0397b8e7108c7a
+Section: !CydiaVn-Tools
+Priority: required
+Homepage: http://cydia.vn/
+Description: Icon cho Cydia.vn source!
+Author: Cydia.vn <repo@cydia.vn>
+Depiction: http://cydia.gsm.vn/t96/
+Name: Cydia.vn Icon
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: jp.ashikase.mousesupport
+Version: 1:1.0
+Architecture: iphoneos-arm
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 159
+Depends: mobilesubstrate (>= 0.9.5101), firmware (>= 3.0), ch.ringwald.hidsupport (>= 1.3.1), preferenceloader, applist, com.rpetrich.rocketbootstrap (>= 1.0.2) | firmware (<< 7.0)
+Filename: debs/jp.ashikase.mousesupport.deb
+Size: 31564
+MD5sum: 16e952458d8ef9021f5f87e2809bf0b7
+SHA1: 3f0becc248a3900253624ba51116e2fee3e3d486
+SHA256: 812b370f6e6d76a33256d74c450572fed033723265e6a5eb741d59997651a259
+Section: Tweaks
+Homepage: http://code.google.com/p/hid-support
+Description: Pointer and external input extension
+Tag: role::hacker, purpose::extension, compatible::ios7, compatible::ios8, compatible::ios9
+Author: Matthias Ringwald <tickets@btstack.uservoice.com>
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=mousesupportData
+Icon: file:///Library/PreferenceLoader/Preferences/Mouse@2x.png
+Name: MouseSupport
+Sponsor: thebigboss.org <http://thebigboss.org>
+
+Package: libactivator
+Version: 1.9.13
+Architecture: iphoneos-arm
+Maintainer: Ryan Petrich <rpetrich+activator@gmail.com>
+Installed-Size: 5060
+Depends: mobilesubstrate (>= 0.9.5101), preferenceloader (>= 2.2.2), com.a3tweaks.flipswitch (>= 1.0.16~rc3), com.rpetrich.rocketbootstrap (>= 1.0.9)
+Conflicts: com.booleanmagic.overboard (<= 1.1), com.ashman.lockinfo (<= 2.0.0-6), sbsettings (<= 3.0.6), com.fuyuchi.missionboardpro (<= 1.3), com.kindadev.nobetaalert, libhide (<< 2.4.1), com.fortysixandtwo.activ8rfix, net.tateu.actisearch, com.jakeashacks.activator, com.udevs.activatorhomebuttoncrashfix, eu.rio-doro.actithemefix
+Replaces: com.booleanmagic.overboard (<= 1.1), com.ashman.lockinfo (<= 2.0.0-6), com.fuyuchi.missionboardpro (<= 1.3), com.kindadev.nobetaalert, com.fortysixandtwo.activ8rfix, net.tateu.actisearch, com.jakeashacks.activator, com.udevs.activatorhomebuttoncrashfix, eu.rio-doro.actithemefix
+Filename: debs/libactivator.deb
+Size: 503982
+MD5sum: 501c151ef8dc49903d499fb03ca23f92
+SHA1: 1d051ecf71f9ab775247694571ddd0fdef56a498
+SHA256: 5b32a3a6fdc8be0ff860a35374c0b499cb50c415c7be7f943c25d76707469d3d
+Section: System
+Priority: optional
+Homepage: https://rpetrich.com/cydia/activator/
+Description: Centralized gestures, button and shortcut management for iOS
+Author: Ryan Petrich <rpetrich+activator@gmail.com>
+Depiction: https://rpetrich.com/cydia/activator/
+Dev: rpetrich
+Icon: file:///Applications/Activator.app/Icon-Small-modern@2x.png
+Name: Activator
+Sponsor: thebigboss.org <http://thebigboss.org>
+
+Package: libstatusbar
+Version: 1:0.9.9.0-1
+Architecture: iphoneos-arm
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 184
+Depends: mobilesubstrate, firmware (>= 4.0), firmware (<< 7.0) | com.rpetrich.rocketbootstrap
+Filename: debs/libstatusbar.deb
+Size: 46052
+MD5sum: a572cda33b24b1751884ae9a8a1f751c
+SHA1: 159edcb8ace4c95fbf50dd6616d8fc31f80cd9ca
+SHA256: 638973c226bb83fdb57ecbba9e4b2ed2a9dcd42a4fa0a0e152299e29cf1fd343
+Section: Development
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=libstatusbarData
+Description: Statusbar icon support for 4.0+
+Tag: purpose::extension, role::developer
+Author: phoenix3200 <phoenix3200.dev@gmail.com>
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=libstatusbarData
+Dev: phoenix
+Name: libstatusbar
+
+Package: local.ipodclassic.phaseone
+Version: 1.5.1
+Architecture: iphoneos-arm
+Maintainer: iPod Classic Project
+Installed-Size: 708
+Depends: firmware (>= 6.0)
+Filename: debs/local.ipodclassic.phaseone.deb
+Size: 1154
+MD5sum: a9cae129fd5aec888f77ba187b3a9f60
+SHA1: ca3e5f977e3015a9acd14e9d9a0a8cb26e9ca6c6
+SHA256: 1f1529c1f89261401ef25311c6e9d5127e9b8fdece4987a12dfb478370a6f00a
+Section: Multimedia
+Priority: optional
+Description: A classic music experience for iOS 6. Independent project, not affiliated with Apple.
+Author: iPod Classic Project
+Name: Classic Pod
+
+Package: me.lululab.libvlc
+Version: 4.0.0
+Architecture: iphoneos-arm
+Maintainer: lululab
+Conflicts: org.videolan.vlckit
+Replaces: org.videolan.vlckit
+Filename: debs/me.lululab.libvlc.deb
+Size: 4964034
+MD5sum: 2db35657b8a38ac152e196c1054578f8
+SHA1: ad32d26d4464c9f6a017eb9f8faa3b49e52101fb
+SHA256: 29b7b8ae71b16be324ef21facad90dd5156a9b80133390c2c3d190cfe6b9bffd
+Section: Libraries
+Description: The video engine behind lululab apps, built on VLC. Installed automatically when an app needs it.
+Author: lululab
+Name: libvlc
+
+Package: me.lululab.prefs
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: lululab
+Installed-Size: 264
+Depends: preferenceloader
+Filename: debs/me.lululab.prefs.deb
+Size: 206922
+MD5sum: ea88b30103b547485d7295aa77499d3e
+SHA1: df382b3fa8fbdd8a08525640a8ae1a08f51d8ae5
+SHA256: 489d8547fa5fd769c90d84987edaa0933fa181064fbc30bea33237fbbfda9e12
+Section: Tweaks
+Description: All your lululab tweak settings in one place in Settings. Installed automatically with your first lululab package.
+Author: lululab
+Name: Lululab Settings
+
+Package: me.lululab.wk
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: lululab
+Installed-Size: 93124
+Depends: firmware (>= 6.0), firmware (<< 8.0), mobilesubstrate, preferenceloader, applist, me.lululab.prefs, me.lululab.stbridge (>= 1.0.0) | com.skyglow.tlsfix, libssl3 (>= 3.0.0), me.lululab.libvlc
+Recommends: com.ps.emojiportlegacy
+Conflicts: cy+cpu.arm64
+Filename: debs/me.lululab.wk.deb
+Size: 55448
+MD5sum: d64a0476669d497d2d710777f67eba7d
+SHA1: 771cb5b4067a8ab28047045d8899f0ca5fb2a696
+SHA256: b437766b7f20c0f6404dc963cc751978dfe028c23643ee5d7e81e1e3680f363b
+Section: Tweaks
+Description: Bring today's web back to your iOS 6 device. Sites that stopped loading or look broken in Safari work again. Very heavy web apps can still crash the browser, since memory is limited.
+Author: lululab
+Name: Web Port
+
+Package: org.chess6legacy.compat
+Version: 0.1.0~alpha2
+Architecture: iphoneos-arm
+Maintainer: Chess6Legacy contributors
+Depends: mobilesubstrate, firmware (>= 6.0), firmware (<< 7.0)
+Filename: debs/org.chess6legacy.compat.deb
+Size: 70108
+MD5sum: e1ff1ef0349cd927566ff03a3c9fdb89
+SHA1: 669a6f324dbd1c88860c9cae677b3f7901f6dd01
+SHA256: cf5b913d79eb14748eed4405eb98c7a30d1e86dddb37d2dbcdbd862aa71c6a9d
+Section: Tweaks
+Description: Experimental modern login and unrated live play for Chess.com 2.12.53 on iOS 6.
+Name: Chess6Legacy
+
+Package: preferenceloader
+Version: 2.2.6
+Architecture: iphoneos-arm
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 526
+Depends: mobilesubstrate
+Filename: debs/preferenceloader.deb
+Size: 67492
+MD5sum: 133dc7edb5784d147762f64d674e3a5c
+SHA1: 894737506b54e43daf38b0d754185e6a43a1fb14
+SHA256: dbead78f98eb67be62555ce7aa7613e14ae30cd4f6b881b4e28532c69c5fc150
+Section: System
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=preferenceloader2Data
+Description: load preferences in style
+Tag: role::hacker, purpose::library
+Author: Sam Bingner <maintainer@sbdhi.com>
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=preferenceloader2Data
+Dev: dustinhowett
+Name: PreferenceLoader
+
+Package: ru.iklassika.client
+Version: 2.0
+Architecture: iphoneos-arm
+Maintainer: nestor
+Installed-Size: 2016
+Depends: firmware (>= 5.1)
+Filename: debs/ru.iklassika.client.deb
+Size: 664
+MD5sum: 1f4104b13b2b51798c01c2dc3f340e3a
+SHA1: 23529a47a6c2b1161b8d26898a27700ab84e3ea5
+SHA256: b624164e754e0b6a7613ac28e9e25ce1370e48720054f1e66ac7fee495a0f3cb
+Section: Applications
+Description: iKlassika native client for iOS 5.1
+Author: nestor
+Name: iKlassika
+
+Package: u.blanxd.opensshport32
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 187
+Depends: cy+cpu.arm, firmware (>= 5), openssh, preferenceloader, u.blanxd.sshswitch32 (>= 1.0)
+Conflicts: cy+cpu.arm64
+Filename: debs/u.blanxd.opensshport32.deb
+Size: 35754
+MD5sum: ee18c6fd12d0bf993b16034e05617fb2
+SHA1: cc04d591b1603053c112a5291a30c56b5b47713f
+SHA256: f1cb05567d791837463ff342419b106f45d077c6f34edb651d09514649d45afd
+Section: Security
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=opensshport32Dp
+Description: OpenSSH menu in Settings
+Tag: purpose::extension
+Author: BlanxdH <blanxd.h@gmail.com>
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=opensshport32Dp
+Dev: blanxd
+Icon: file:///Library/PreferenceBundles/OpenSshPort.bundle/OpenSshPort@2x.png
+Name: OpenSSH Settings (32-bit)
+Sponsor: thebigboss.org <http://thebigboss.org>
+
+Package: u.blanxd.sshswitch32
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 367
+Depends: cy+cpu.arm, openssh (>= 6.2)
+Conflicts: cy+cpu.arm64, u.blanxd.opensshport32 (<< 1.0~b3)
+Filename: debs/u.blanxd.sshswitch32.deb
+Size: 17692
+MD5sum: 79ee2a6b67e8b9bd699c05c2ecc80c19
+SHA1: c92cce7177a1141c2dc757f55baec47cf4214a62
+SHA256: fe705444fbbfa65029fdb3a992faf0419213630a5c90ea39145b2ca95815e670
+Section: Utilities
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=sshswitch32Dp
+Description: CLI tool for changing OpenSSH settings
+Tag: purpose::console
+Author: BlanxdH <blanxd.h@gmail.com>
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=sshswitch32Dp
+Dev: blanxd
+Name: SSHswitch (32-bit)
+Sponsor: thebigboss.org <http://thebigboss.org>
+
+Package: veency
+Version: 0.9.3500
+Architecture: iphoneos-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 1160
+Pre-Depends: dpkg (>= 1.14.25-8)
+Depends: mobilesubstrate (>= 0.9.2966), firmware (<< 7.0) | mobilesubstrate (>= 0.9.5001), firmware (>= 7.0) | com.saurik.iphone.ske, preferenceloader (>= 2.1.0), firmware (<< 7.0) | preferenceloader (>= 2.2.2), jp.ashikase.mousesupport | firmware (<< 3.0), firmware (<< 7.0) | jp.ashikase.mousesupport (>= svn.r217), libstatusbar | firmware (<< 4.0), firmware (<< 6.0) | ch.ringwald.springboardaccess
+Conflicts: com.saurik.iphone.vncs
+Replaces: com.saurik.iphone.vncs
+Filename: debs/veency.deb
+Size: 621330
+MD5sum: 7406405f9d337adc6e8d148979ac6d98
+SHA1: 194e50fccc286a778dbbdeb767591f5dccf429f0
+SHA256: aa37f43180fe47dc338db9de87c03e08eb3d894bb4c234a708ed2a70213e1dec
+Section: Networking
+Priority: optional
+Description: a VNC /server/ for the iPhone
+Tag: purpose::daemon, role::enduser
+Author: Jay Freeman (saurik) <saurik@saurik.com>
+Depiction: http://cydia.saurik.com/info/veency/
+Name: Veency
+
+Package: vn.gsm.infinidock
+Version: 2.1.2-1
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Installed-Size: 212
+Pre-Depends: firmware (>= 5.0)
+Depends: gsmicon, mobilesubstrate, preferenceloader (>= 1.1), com.chpwn.iconsupport
+Conflicts: com.saurik.iphone.fid, com.weiphone.setwallpaper3, com.macciti.6icondock, com.imario.supremepreferencesthree, com.thecyberduck.springboardenhancer
+Replaces: com.saurik.iphone.fid, com.weiphone.setwallpaper3, com.macciti.6icondock, com.imario.supremepreferencesthree, com.thecyberduck.springboardenhancer
+Provides: com.saurik.iphone.fid, com.macciti.6icondock
+Filename: debs/vn.gsm.infinidock.deb
+Size: 62872
+MD5sum: ea90382f0cfa9ca1b7c8e2ded4044c44
+SHA1: 5bc702c4c4888dceb5c6170981ef1589cdd76579
+SHA256: 428ed7d446275fbb4727962d6b48e85afdd9f5b5b182ba81080ef7497a726686
+Section: !CydiaVn-Tools
+Homepage: http://cydia.vn/
+Description: Scroll your dock with infinite icons!
+Author: chpwn <repo@cydia.vn>
+Depiction: http://cydia.gsm.vn/t658/
+Name: Infinidock
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
